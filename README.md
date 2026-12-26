@@ -8,9 +8,7 @@ Depois passei um tempo no varejo, como vendedor e gerente de loja. Em dezembro d
 
 ## Ferramentas
 
-Testes manuais · Testes de API (Postman, Rest-Assured) · SQL · Jira · Java · Selenium · Cucumber · Cypress · Git
-
-Testes automatizados (Selenium, Cypress, Cucumber, Rest-Assured, JUnit) · Testes de API (Postman) · SQL · Jira · Java · Git
+Testes manuais · Testes automatizados (Selenium, Cypress, Cucumber, Rest-Assured, JUnit) · Testes de API (Postman) · SQL · Jira · Java · Git
 
 ## Projeto
 
